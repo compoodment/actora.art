@@ -164,7 +164,7 @@ The site uses only cookies and browser storage it needs to work. They are not us
 Cookies:
 
 - **guestId:** keeps a guest's Aurora conversation together. 7 days.
-- **authSession:** keeps you signed in. 30 days after last use, or until you sign out or the session is revoked.
+- **`__Host-authSession`:** keeps you signed in. 30 days after last use, or until you sign out or the session is revoked.
 
 Browser storage, kept until you close the tab:
 
