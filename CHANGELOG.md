@@ -4,6 +4,11 @@ Public release notes for actora.art.
 
 This changelog is visitor-facing. Private implementation, operations, and remediation details are not documented in the public repo.
 
+## 0.3.106 - 2026-12-17
+
+- Security updates to the tools the site is built with.
+- actoraOS is now `0.3.106`.
+
 ## 0.3.105 - 2026-12-01
 
 - Everyone signs in once after this update: the sign-in cookie got a stricter name and kind.
