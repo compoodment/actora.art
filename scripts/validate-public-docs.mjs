@@ -13,6 +13,7 @@ const repositoryRoot = path.resolve(
 const fixedPublicFiles = new Set([
   '.gitignore',
   '.github/workflows/public-docs.yml',
+  'AGENTS.md',
   'CHANGELOG.md',
   'README.md',
   'scripts/validate-public-docs.mjs',

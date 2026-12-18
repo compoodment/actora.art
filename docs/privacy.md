@@ -1,6 +1,6 @@
 # Privacy statement
 
-Last updated: 21 November 2026
+Last updated: 18 December 2026
 
 actora.art is a personal, non-commercial website. This statement says which personal data the site processes, why, for how long, who receives it and what your rights are.
 
@@ -14,7 +14,7 @@ For questions about this statement or to exercise your rights, email [actora@put
 
 - The site shows no advertising, uses no analytics or tracking services, and does not sell personal data or share it for advertising.
 - Your network (IP) address is not stored. The site keeps only a code made from it with a secret key, which cannot be turned back into the address.
-- What you post for others to see stays online until you remove it. Everything the site keeps about you behind the scenes is gone within six months, from backups too.
+- Your signed-in conversations, profile, social records and saved preferences stay until you remove them or delete your account. Records we keep to run the site and each backup copy expire within 183 days of creation.
 - Aurora is an AI. What you send Aurora is passed to Ollama Cloud, mainly in the United States, to write a reply.
 - The site runs on a computer that computment owns and operates himself. Visitors reach it through a relay server at Contabo in the European Union. Encrypted backups are stored at Hetzner in Germany.
 - You can delete your chats, your memories, your profile and your account yourself at any time, and ask us for anything else by email.
@@ -47,7 +47,7 @@ A username and a passkey are needed to create an account. Without them you can s
 
 ### 3.4 Profiles, guestbooks and friends
 
-We store your account picture and status line, and your profile page's draft and published content: its text, uploaded pictures and other files, look, layout and featured friends. We remove common location and camera details from pictures and videos you upload to your profile. A profile is private until you publish it. Guestbook notes are stored with their author and the time they were written. We also store friendships, friend requests, the people you block, and your notifications. When a badge is removed, its label and account links can remain in a removed record. Records older than 30 days are removed when badges are maintained or the site starts.
+We store your account picture and status line, and your profile page's draft and published content: its text, uploaded pictures and other files, look, layout and featured friends. We remove common location and camera details from pictures and videos you upload to your profile. A profile is private until you publish it. Guestbook notes are stored with their author and the time they were written. We also store friendships, friend requests, the people you block, and your notifications. When a badge is removed, its label and account links can remain in a removed record. We remove these records after 30 days.
 
 **Legal basis:** providing these features (article 6(1)(b) GDPR).
 
@@ -103,7 +103,7 @@ To help us find problems, the site normally sends a small error report when its 
 
 ## 4. What is public and who can see it
 
-What you post for others to see is public on purpose and stays online until you remove it or delete your account: your published profile with its pictures and files, your status line, notes you leave in guestbooks, and Wall marks, which disappear on their own after 3 days. Everything else in section 5 is kept behind the scenes and follows the limits there, six months at most.
+What you post for others to see is public on purpose and stays online until you remove it or delete your account: your published profile with its pictures and files, your status line, notes you leave in guestbooks, and Wall marks, which disappear on their own after 3 days. Private account content follows your account settings and the deletion rules in section 5.
 
 Published profiles, guestbook notes and visible Wall marks can be seen by anyone. Everything else is private, including Aurora conversations, memories, friendships and blocks. The friends you feature on a published profile are shown there. If someone writes about you on a profile or in a guestbook, you can ask us to remove it at actora@putment.com.
 
@@ -111,17 +111,20 @@ The site's administration tools show account and usage overviews, not the text o
 
 ## 5. How long we keep data
 
-- **Signed-in sessions:** 30 days after last use, or until you sign out or the session is revoked.
+For records we use to run and protect the site, the clock starts when we first write each record or, for older records with no usable date, when we first load it under this rule. Activity and renewals cannot extend it past 183 days. Shorter limits still apply. This limit does not remove your signed-in conversations, profile, friendships, guestbook notes or saved preferences.
+
+- **Signed-in sessions:** 30 days after last use or 183 days after sign-in, whichever comes first. Signing out or revoking the session ends it sooner.
 - **Your account, passkeys, profile and Wall settings:** until you change or delete them, or delete your account.
 - **Notifications:** the site keeps the latest 500 in all and drops older ones; notifications about a friend request are removed when either person blocks the other or archives their account.
 - **Aurora conversations and custom instructions (signed in):** until you delete them or your account. An empty active conversation is deleted after 6 hours.
-- **Aurora conversation (guest):** deleted 3 days after its last message. If you sign in or create an account in that browser before then, it moves into your account, when the account has room for another conversation, and is then kept like your other conversations.
+- **Aurora conversation (guest):** deleted 3 days after its last message or 183 days after it began, whichever comes first. If you sign in or create an account in that browser before then, it moves into your account, when the account has room for another conversation, and is then kept like your other conversations.
 - **Aurora memories:** until they expire, you remove them, you delete the conversation they came from, or you delete your account. When Aurora has 50 notes, it removes the oldest unpinned note to make room for a new one.
 - **Wall marks and their network codes:** at most 3 days.
 - **Network codes on guest usage limits:** until the daily limit resets.
-- **Network codes on Aurora conversations and account Wall allowances:** removed after 14 days without use. Guest Wall allowance records are removed when the site starts.
-- **Network code on your account's daily limit:** replaced each time you use Aurora and removed after 14 days without use.
-- **Network codes in blocks:** at most 90 days, unless an administrator renews the block.
+- **Network codes on Aurora conversations and account Wall allowances:** removed after 14 days without use or 183 days after the code was first saved, whichever comes first. Guest Wall allowance records are removed when the site starts.
+- **Network code on your account's daily limit:** removed when the daily allowance resets.
+- **Network codes in blocks:** up to 90 days at a time. Renewals cannot extend a block beyond 183 days from its start. For older blocks with no start date, renewals cannot pass the earlier of the saved expiry and 183 days from first load.
+- **Account restrictions:** up to 183 days from the first decision, even if renewed.
 - **Crawler counts:** daily totals for 30 days.
 - **Reports:** at most 183 days after the report was made, decided or not; a decided report is deleted sooner if 180 days pass after its decision first.
 - **Deleted usernames:** reserved for 90 days so nobody else can take them over at once, without any link to the former account.
@@ -134,13 +137,13 @@ When you delete your account, the site removes your account, passkeys, sessions,
 
 ## 6. Backups
 
-To recover from failures, we keep backups:
+Every backup has its own deadline, including copies of content you keep in your account. We use the following backups to recover from failures.
 
 - nightly copies on the same computer, kept for 7 days;
-- copies made before each update of the site: the latest 10, each removed once it is 6 months old;
-- encrypted copies of the site and of our email at Hetzner in Germany, made daily; none is kept longer than 6 months, and expired copies are removed each week.
+- up to 10 recent site updates, with each backup kept for at most 183 days;
+- encrypted copies of the site and of our email at Hetzner in Germany, made daily and kept for at most 183 days.
 
-When you delete something, it disappears from the site at once, but it can remain in a backup until that backup expires: for at most 6 months. Error reports (section 3.10) are never included in backups. Backups are used only to restore the site after a failure.
+When you delete something, it disappears from the site at once, but a backup can still contain it for up to 183 days from the day we made that copy. Error reports (section 3.10) are never included in backups. Backups are used only to restore the site after a failure.
 
 ## 7. Who receives your data
 
@@ -164,7 +167,7 @@ The site uses only cookies and browser storage it needs to work. They are not us
 Cookies:
 
 - **guestId:** keeps a guest's Aurora conversation together. 7 days.
-- **`__Host-authSession`:** keeps you signed in. 30 days after last use, or until you sign out or the session is revoked.
+- **`__Host-authSession`:** keeps you signed in. 30 days after last use or 183 days after sign-in, whichever comes first. Signing out or revoking the session ends it sooner.
 
 Browser storage, kept until you close the tab:
 

@@ -4,6 +4,11 @@ Public release notes for actora.art.
 
 This changelog is visitor-facing. Private implementation, operations, and remediation details are not documented in the public repo.
 
+## 0.3.108 - 2026-12-18
+
+- Your signed-in conversations, profile, social records and preferences stay until you remove them or delete your account. Everything the site keeps to run itself, and every backup copy, is gone within 183 days of being created.
+- actoraOS is now `0.3.108`.
+
 ## 0.3.107 - 2026-12-18
 
 - Recovery keys made before the November recovery update no longer work, and the reminders to replace them are gone.
