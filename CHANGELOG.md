@@ -4,6 +4,11 @@ Public release notes for actora.art.
 
 This changelog is visitor-facing. Private implementation, operations, and remediation details are not documented in the public repo.
 
+## 0.3.107 - 2026-12-18
+
+- Recovery keys made before the November recovery update no longer work, and the reminders to replace them are gone.
+- actoraOS is now `0.3.107`.
+
 ## 0.3.106 - 2026-12-17
 
 - Security updates to the tools the site is built with.
