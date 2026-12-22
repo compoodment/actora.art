@@ -4,6 +4,12 @@ Public release notes for actora.art.
 
 This changelog is visitor-facing. Private implementation, operations, and remediation details are not documented in the public repo.
 
+## 0.3.109 - 2026-12-22
+
+- The privacy statement now says what Space (space.actora.art) keeps in your browser: your settings, and prepared maps of planets and moons so they load faster next time.
+- Security updates to the tools the site is built with.
+- actoraOS is now `0.3.109`.
+
 ## 0.3.108 - 2026-12-18
 
 - Your signed-in conversations, profile, social records and preferences stay until you remove them or delete your account. Everything the site keeps to run itself, and every backup copy, is gone within 183 days of being created.

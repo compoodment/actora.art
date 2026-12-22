@@ -1,6 +1,6 @@
 # Privacy statement
 
-Last updated: 18 December 2026
+Last updated: 22 December 2026
 
 actora.art is a personal, non-commercial website. This statement says which personal data the site processes, why, for how long, who receives it and what your rights are.
 
@@ -149,7 +149,7 @@ When you delete something, it disappears from the site at once, but a backup can
 
 We do not sell personal data or share it for advertising or analytics. Personal data is received only by:
 
-- **Contabo GmbH** (European Union), which provides the virtual server our relay runs on. The relay passes the encrypted (HTTPS) connection through to our server unread: it sees the site name and your network address, but not your requests, and keeps no record of them. To stop abuse it holds network addresses in memory for 10 minutes, never on disk. Unencrypted requests are redirected to the encrypted address there. Its firewall does not record network addresses; records from before 21 November 2026 are deleted by 19 December 2026.
+- **Contabo GmbH** (European Union), which provides the virtual server our relay runs on. The relay passes the encrypted (HTTPS) connection through to our server unread: it sees the site name and your network address, but not your requests, and keeps no record of them. To stop abuse it holds network addresses in memory for 10 minutes, never on disk. Unencrypted requests are redirected to the encrypted address there. Its firewall does not record network addresses.
 - **Hetzner Online GmbH** (Germany), which stores our encrypted backups. Hetzner cannot read them.
 - **Ollama** (mainly the United States), which receives what Aurora needs to reply, as described in section 3.5. According to Ollama's privacy policy, it processes these requests only to provide its service and does not use them to train models.
 - **Authorities**, only when we are legally required to provide data.
@@ -162,7 +162,7 @@ All other processing takes place in the European Union.
 
 ## 9. Cookies and browser storage
 
-The site uses only cookies and browser storage it needs to work. They are not used for tracking or advertising, which is why the site does not ask for your consent and shows no cookie banner.
+The site uses only cookies and browser storage it needs to work or to load faster. They are not used for tracking or advertising, which is why the site does not ask for your consent and shows no cookie banner.
 
 Cookies:
 
@@ -181,6 +181,11 @@ Browser storage, kept until you clear it:
 - **actora.wall.toolRail.v1:** your Wall panel width. Older browsers may also have a wall-tool-preference entry; it is no longer updated.
 - **wall-info-seen, actora-aurora-hint-seen:** whether you have seen the Wall and Aurora tips.
 - **actora:error-reports:** whether you switched error reports off in this browser (section 3.10).
+
+Browser storage used by Space (space.actora.art):
+
+- **Names that start with actora.space:** your control and quality settings. Kept until you clear them.
+- **space-textures:** prepared surface maps of planets and moons, at most about 1 GB, so they don't have to be downloaded and prepared again. With the maps Space keeps the order in which they were last used, so that the longest unused can go first. Space removes maps that a new version no longer uses or when it needs room. Otherwise they stay until you or your browser clear them.
 
 Browser storage stays on your device, except that guest custom instructions are sent for Aurora replies when enabled. You can remove it, and the cookies, in your browser's settings.
 
