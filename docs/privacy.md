@@ -12,7 +12,7 @@ For questions about this statement or to exercise your rights, email [actora@put
 
 ## 2. Summary
 
-- The site shows no advertising, uses no analytics or tracking services, and does not sell personal data or share it for advertising.
+- The site shows no advertising, uses no analytics or tracking services, and does not sell personal data or share it for advertising. Space's short technical report is our own, not a service of others.
 - Your network (IP) address is not stored. The site keeps only a code made from it with a secret key, which cannot be turned back into the address.
 - Your signed-in conversations, profile, social records and saved preferences stay until you remove them or delete your account. Records we keep to run the site and each backup copy expire within 183 days of creation.
 - Aurora is an AI. What you send Aurora is passed to Ollama Cloud, mainly in the United States, to write a reply.
@@ -131,6 +131,7 @@ For records we use to run and protect the site, the clock starts when we first w
 - **Administration log:** at most 183 days, with page addresses stored without names or IDs; once it reaches a fixed size, the oldest entries are removed sooner.
 - **Aurora instruction editing history:** the editor’s account ID, username, role, reason and time, for at most 183 days. When the editor's account is deleted, the account ID and username are removed from it. Account administrators can see this history; older entries are removed sooner as the history fills.
 - **Error reports:** up to seven days.
+- **Space reports:** whole ones until the test period ends, at most 30 days; then only counts, for at most 6 months. Never in backups.
 - **Emails:** no longer than needed to handle your message, then deleted.
 
 When you delete your account, the site removes your account, passkeys, sessions, profile, guestbook, notes you left in other guestbooks, Aurora conversations and memories, friendships, and Wall data at once. Reports keep the copy made when the report was filed, without the link to your account, until the report's own period ends. If you archive your account instead, it is hidden and its data is kept until you restore or delete it, except that pending friend requests and their notifications are removed. Your friends still see your username in their friends list on their own account page, marked as unavailable, and can end the friendship; anyone who blocked you still sees your username in their list of blocks and can remove the block.
@@ -186,10 +187,10 @@ Browser storage, kept until you clear it:
 
 Browser storage used by Space (space.actora.art):
 
-- **Names that start with actora.space:** your control, quality and look settings, and the length of the trails. Kept until you clear them.
+- **Names that start with actora.space:** your control, quality, look and report settings, and the length of the trails. Kept until you clear them.
 - **space-textures:** prepared surface maps of planets and moons, at most about 1 GB, so they don't have to be downloaded and prepared again. With the maps Space keeps the order in which they were last used, so that the longest unused can go first. Space removes maps that a new version no longer uses or when it needs room. Otherwise they stay until you or your browser clear them.
 
-Browser storage stays on your device, except that guest custom instructions are sent for Aurora replies when enabled. You can remove it, and the cookies, in your browser's settings.
+Browser storage stays on your device, except that guest custom instructions are sent for Aurora replies when enabled, and that Space's report (space.actora.art/privacy/) names the settings you changed. You can remove it, and the cookies, in your browser's settings.
 
 ## 10. Your rights
 

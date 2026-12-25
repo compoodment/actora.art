@@ -4,6 +4,11 @@ Public release notes for actora.art.
 
 This changelog is visitor-facing. Private implementation, operations, and remediation details are not documented in the public repo.
 
+## 0.3.111 - 2026-12-25
+
+- The privacy statement names the short technical report that Space (space.actora.art) sends during a test of one week, and how long it is kept.
+- actoraOS is now `0.3.111`.
+
 ## 0.3.110 - 2026-12-25
 
 - The guides and the privacy statement say what the site does today: upload limits, how long a sign-in lasts, what Aurora remembers, what a report keeps, and everything your browser stores.
