@@ -4,6 +4,13 @@ Public release notes for actora.art.
 
 This changelog is visitor-facing. Private implementation, operations, and remediation details are not documented in the public repo.
 
+## 0.3.112 - 2026-12-25
+
+- Adding or removing a passkey now asks for one you already have.
+- Account says when a passkey was last added or removed, and what to do without one.
+- After a restore from a backup, deleted accounts stay deleted. The privacy statement says what can come back.
+- actoraOS is now `0.3.112`.
+
 ## 0.3.111 - 2026-12-25
 
 - The privacy statement names the short technical report that Space (space.actora.art) sends during a test of one week, and how long it is kept.

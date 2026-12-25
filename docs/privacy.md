@@ -39,7 +39,7 @@ If you do not have an account, the site gives your browser a guest cookie. It ke
 
 ### 3.3 Accounts and sign-in
 
-To create an account you choose a username and register a passkey. We store your username and display name, your role on the site, the public part of each passkey with technical details (such as the type of device, when it was added and last used, and an optional name you give it), and your signed-in sessions with their expiry and last-use times. If you set up a recovery key, we store a one-way check value made from it. The recovery key itself is never stored.
+To create an account you choose a username and register a passkey. We store your username and display name, your role on the site, the public part of each passkey with technical details (such as the type of device, when it was added and last used, and an optional name you give it), and your signed-in sessions with their expiry and last-use times. We also note when your passkeys last changed, and whether one was added, removed or replaced, to show you on your Account page. If you set up a recovery key, we store a one-way check value made from it. The recovery key itself is never stored.
 
 A username and a passkey are needed to create an account. Without them you can still use the site as a guest.
 
@@ -114,7 +114,7 @@ The site's administration tools show account and usage overviews, not the text o
 For records we use to run and protect the site, the clock starts when we first write each record or, for older records with no usable date, when we first load it under this rule. Activity and renewals cannot extend it past 183 days. Shorter limits still apply. This limit does not remove your signed-in conversations, profile, friendships, guestbook notes or saved preferences.
 
 - **Signed-in sessions:** 30 days after last use or 183 days after sign-in, whichever comes first. Signing out or revoking the session ends it sooner.
-- **Your account, passkeys, profile and Wall settings:** until you change or delete them, or delete your account.
+- **Your account, passkeys, the note of your last passkey change, profile and Wall settings:** until you change or delete them, or delete your account.
 - **Notifications:** the site keeps the latest 500 in all and drops older ones; notifications about a friend request are removed when either person blocks the other or archives their account.
 - **Aurora conversations and custom instructions (signed in):** until you delete them or your account. An empty active conversation is deleted after 6 hours.
 - **Aurora conversation (guest):** deleted 3 days after its last message or 183 days after it began, whichever comes first. If you sign in or create an account in that browser before then, it moves into your account and is then kept like your other conversations.
@@ -144,7 +144,7 @@ Every backup has its own deadline, including copies of content you keep in your 
 - up to 10 recent site updates, with each backup kept for at most 183 days;
 - encrypted copies of the site and of our email at Hetzner in Germany, made daily and kept for at most 183 days.
 
-When you delete something, it disappears from the site at once, but a backup can still contain it for up to 183 days from the day we made that copy. Error reports (section 3.10) are never included in backups. Backups are used only to restore the site after a failure.
+When you delete something, it disappears from the site at once, but a backup can still contain it for up to 183 days from the day we made that copy. Error reports (section 3.10) are never included in backups. Backups are used only to restore the site after a failure. If a failure forces us to put back a backup, what you deleted or changed after it was made may be back as it was, such as a page you took offline or somebody you blocked. Look, and change it again.
 
 ## 7. Who receives your data
 
