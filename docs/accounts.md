@@ -20,7 +20,7 @@ You create an account, sign in and sign out in the [terminal](terminal.md) on th
 
 ## Sign-ins
 
-- A sign-in lasts 30 days after you last used it.
+- A sign-in lasts 30 days after you last used it, and never longer than 183 days after you signed in.
 - `sessions` in the terminal and the Account page list your sign-ins: when each started and was last active. No location or browser name is kept.
 - `logout` signs out this browser, `logout --others` every other one, `logout --everywhere` all of them. `sessions --sign-out <n>` ends one.
 
@@ -40,6 +40,6 @@ Deleting is for good. On Account, type `delete @<username> forever` and use a pa
 - Gone at once: your account, passkeys, recovery key, profile and uploads, your guestbook, notes you left in other guestbooks, badges, friendships, blocks, Aurora chats and memories, and Wall data.
 - The username is reserved for 90 days.
 - Administrators can delete or archive their own account the same way, except the site owner's account.
-- Reports by you or about you stay, without your name, until 180 days after they are closed, and never longer than 183 days after the report was made.
+- Reports by you or about you keep the copy made when the report was filed, without the link to your account. Each stays until 180 days after it is closed, and never longer than 183 days after it was made.
 - Backups keep a copy until they expire. See [privacy](privacy.md).
 - If the connection drops while deleting, try to sign in once before you delete again.

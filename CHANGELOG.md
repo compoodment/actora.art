@@ -4,6 +4,14 @@ Public release notes for actora.art.
 
 This changelog is visitor-facing. Private implementation, operations, and remediation details are not documented in the public repo.
 
+## 0.3.110 - 2026-12-25
+
+- The guides and the privacy statement say what the site does today: upload limits, how long a sign-in lasts, what Aurora remembers, what a report keeps, and everything your browser stores.
+- The privacy statement explains what our relay server does for Space (space.actora.art).
+- Files in a profile you have not published are open only to you, no longer to administrators who have the address.
+- Two old notes that the site once stored in your browser are removed on your next visit.
+- actoraOS is now `0.3.110`.
+
 ## 0.3.109 - 2026-12-22
 
 - The privacy statement now says what Space (space.actora.art) keeps in your browser: your settings, and prepared maps of planets and moons so they load faster next time.

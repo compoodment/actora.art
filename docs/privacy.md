@@ -1,6 +1,6 @@
 # Privacy statement
 
-Last updated: 22 December 2026
+Last updated: 25 December 2026
 
 actora.art is a personal, non-commercial website. This statement says which personal data the site processes, why, for how long, who receives it and what your rights are.
 
@@ -117,7 +117,7 @@ For records we use to run and protect the site, the clock starts when we first w
 - **Your account, passkeys, profile and Wall settings:** until you change or delete them, or delete your account.
 - **Notifications:** the site keeps the latest 500 in all and drops older ones; notifications about a friend request are removed when either person blocks the other or archives their account.
 - **Aurora conversations and custom instructions (signed in):** until you delete them or your account. An empty active conversation is deleted after 6 hours.
-- **Aurora conversation (guest):** deleted 3 days after its last message or 183 days after it began, whichever comes first. If you sign in or create an account in that browser before then, it moves into your account, when the account has room for another conversation, and is then kept like your other conversations.
+- **Aurora conversation (guest):** deleted 3 days after its last message or 183 days after it began, whichever comes first. If you sign in or create an account in that browser before then, it moves into your account and is then kept like your other conversations.
 - **Aurora memories:** until they expire, you remove them, you delete the conversation they came from, or you delete your account. When Aurora has 50 notes, it removes the oldest unpinned note to make room for a new one.
 - **Wall marks and their network codes:** at most 3 days.
 - **Network codes on guest usage limits:** until the daily limit resets.
@@ -149,7 +149,7 @@ When you delete something, it disappears from the site at once, but a backup can
 
 We do not sell personal data or share it for advertising or analytics. Personal data is received only by:
 
-- **Contabo GmbH** (European Union), which provides the virtual server our relay runs on. The relay passes the encrypted (HTTPS) connection through to our server unread: it sees the site name and your network address, but not your requests, and keeps no record of them. To stop abuse it holds network addresses in memory for 10 minutes, never on disk. Unencrypted requests are redirected to the encrypted address there. Its firewall does not record network addresses.
+- **Contabo GmbH** (European Union), which provides the virtual server our relay runs on. For actora.art the relay passes the encrypted (HTTPS) connection through to our server unread: it sees the site name and your network address, but not your requests, and keeps no record of them. For Space (space.actora.art) the relay opens the encrypted connection itself, takes your network address out and passes the request on to our server over our own encrypted network. It keeps no log of visits. When a download breaks off, it notes the time and the name of the file, without your network address or your browser, for at most 30 days. To stop abuse it holds network addresses in memory for 10 minutes, never on disk. Unencrypted requests are redirected to the encrypted address there. Its firewall does not record network addresses.
 - **Hetzner Online GmbH** (Germany), which stores our encrypted backups. Hetzner cannot read them.
 - **Ollama** (mainly the United States), which receives what Aurora needs to reply, as described in section 3.5. According to Ollama's privacy policy, it processes these requests only to provide its service and does not use them to train models.
 - **Authorities**, only when we are legally required to provide data.
@@ -172,6 +172,7 @@ Cookies:
 Browser storage, kept until you close the tab:
 
 - **actora-terminal-state-v2:** the terminal's recent output and commands.
+- **actora-terminal-command:** a command that another page puts ready for you in the terminal, with your account ID and, when you sign out another browser, a code for that sign-in. Removed when the terminal reads it, at the latest when you close the tab.
 - **actora-history-current, actora-history-max:** whether back and forward are available in the footer.
 - **actora-aurora-guest-preferences-v1:** a guest's custom instructions for Aurora.
 - **actora-account-lifecycle-notice:** a one-time notice after you archive or delete your account.
@@ -179,12 +180,13 @@ Browser storage, kept until you close the tab:
 Browser storage, kept until you clear it:
 
 - **actora.wall.toolRail.v1:** your Wall panel width. Older browsers may also have a wall-tool-preference entry; it is no longer updated.
-- **wall-info-seen, actora-aurora-hint-seen:** whether you have seen the Wall and Aurora tips.
+- **wall-info-seen, actora-aurora-hint-seen:** no longer used; the site removes them on your next visit.
+- **actora-identity-change-v1:** a time and a random number, so that your other tabs notice when you sign in or out.
 - **actora:error-reports:** whether you switched error reports off in this browser (section 3.10).
 
 Browser storage used by Space (space.actora.art):
 
-- **Names that start with actora.space:** your control and quality settings. Kept until you clear them.
+- **Names that start with actora.space:** your control, quality and look settings, and the length of the trails. Kept until you clear them.
 - **space-textures:** prepared surface maps of planets and moons, at most about 1 GB, so they don't have to be downloaded and prepared again. With the maps Space keeps the order in which they were last used, so that the longest unused can go first. Space removes maps that a new version no longer uses or when it needs room. Otherwise they stay until you or your browser clear them.
 
 Browser storage stays on your device, except that guest custom instructions are sent for Aurora replies when enabled. You can remove it, and the cookies, in your browser's settings.

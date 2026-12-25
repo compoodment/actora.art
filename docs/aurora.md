@@ -4,7 +4,7 @@ Aurora is the AI assistant of [actora.art](https://actora.art/). You chat with i
 
 ## Chats
 
-- Without an account you are a guest, and guests get one chat. The site stores it, a cookie ties your browser to it, and it is deleted 3 days after its last message. If you sign in or create an account in that browser before then, the chat moves into your account, when it has room for another chat, and is kept until you delete it.
+- Without an account you are a guest, and guests get one chat. The site stores it, a cookie ties your browser to it, and it is deleted 3 days after its last message. If you sign in or create an account in that browser before then, the chat moves into your account and is kept until you delete it.
 - All guests share one daily allowance of messages, and the page shows what is left of it; a web search or page read Aurora makes for a guest uses one too. When it runs out, sign in or come back tomorrow. Signed in, you have your own.
 - Signed in, your chats are kept until you delete them. A chat with no messages is deleted after 6 hours.
 - Deleting a chat deletes the memories saved from it. Starting over keeps them.
@@ -27,7 +27,7 @@ Aurora is the AI assistant of [actora.art](https://actora.art/). You chat with i
 Aurora can remember short facts about you between chats. This needs an account.
 
 - Aurora saves a fact when you ask, including your own health facts and links; it refuses actual passwords, keys, codes and ID numbers, but a mention like "I use a password manager" is fine. Ordinary yeses such as "yes thanks", "sure" or "ja, zeker" confirm its offers; a reply with "no" or "don't" cancels. It can also save one unasked, from what you wrote, and keeps short notes of its own. Each save shows under the reply, with undo.
-- Up to 100 memories of 300 characters each, and 50 notes. A new note replaces the oldest unpinned one.
+- Up to 100 memories of 300 characters each. Up to 50 of them are Aurora's own notes, of up to 200 characters. A new note replaces the oldest unpinned one.
 - Preferences, interaction memories and pinned memories go into every reply, plus up to 6 others that fit. At most 100 memories and 30,000 characters of memory text go into one reply.
 - Once Aurora has read a page, file or photo in a reply, it saves nothing unasked in that reply. A memory saved in such a chat is labelled.
 - Once a chat has read outside text, Aurora writes no more notes in that chat until you start over.
